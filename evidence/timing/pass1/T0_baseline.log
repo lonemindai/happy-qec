@@ -1,0 +1,8 @@
+2026-11-25T09:29:30-06:00
+lake env lean timing/T0_baseline.lean (timeout 900s, MemoryMax via systemd-run)
+	User time (seconds): 2.24
+	System time (seconds): 1.68
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.93
+	Maximum resident set size (kbytes): 3505504
+	Exit status: 0
+EXIT 0

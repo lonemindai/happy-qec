@@ -1,0 +1,228 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/uaT/hvOwj77+S2KM8OX14aM+3FM</id>
+  <title>arXiv Query: search_query=all:"HaPPY code"&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-11-25T18:36:39Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22HaPPY+code%22&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>10</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2005.05971v1</id>
+    <title>The infinite-dimensional HaPPY code: entanglement wedge reconstruction and dynamics</title>
+    <updated>2020-05-12T18:00:00Z</updated>
+    <link href="https://arxiv.org/abs/2005.05971v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.05971v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We construct an infinite-dimensional analog of the HaPPY code as a growing series of stabilizer codes defined respective to their Hilbert spaces. The Hilbert spaces are related by isometric maps, which we define explicitly. We construct a Hamiltonian that is compatible with the infinite-dimensional HaPPY code and further study the stabilizer of our code, which has an inherent fractal structure. We use this result to study the dynamics of the code and map a nontrivial bulk Hamiltonian to the boundary. We find that the image of the mapping is scale invariant, but does not create any long-range entanglement in the boundary, therefore failing to reproduce the features of a CFT. This result shows the limits of the HaPPY code as a model of the AdS/CFT correspondence, but also hints that the relevance of quantum error correction in quantum gravity may not be limited to the CFT context.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-12T18:00:00Z</published>
+    <arxiv:comment>49 pages+references+appendix, 24 figures, 5 tables</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Elliott Gesteau</name>
+    </author>
+    <author>
+      <name>Monica Jinwoo Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2510.08520v1</id>
+    <title>Tripartite entanglement in the HaPPY code is not holographic</title>
+    <updated>2025-10-09T17:48:08Z</updated>
+    <link href="https://arxiv.org/abs/2510.08520v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2510.08520v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Holographic states satisfy several entropic inequalities owing to the Ryu-Takayangi formula. A drawback of these inequalities is that they only use bipartite entanglement in their formulation. We investigate a recently proposed "GHZ-forbidding" inequality, built out of the reflected entropy and the tripartite multi-entropy, that holds for holographic states. We show that the inequality is either violated or saturated, but never strictly satisfied, by stabilizer states, thereby showing that stabilizer states are not holographic. As a consequence, we show that tripartite entanglement in the HaPPY code is not holographic.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-10-09T17:48:08Z</published>
+    <arxiv:comment>28 pages, 11 figures. Comments are welcome!</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Sriram Akella</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2409.02029v2</id>
+    <title>Bulk-boundary correspondence from hyper-invariant tensor networks</title>
+    <updated>2024-11-08T10:44:29Z</updated>
+    <link href="https://arxiv.org/abs/2409.02029v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2409.02029v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We introduce a tensor network designed to faithfully simulate the AdS/CFT correspondence, akin to the multi-scale entanglement renormalization ansatz (MERA), following hyper-invariant tensor network. The proposed construction integrates bulk indices within the network architecture to uphold the key features of the HaPPY code, including complementary recovery. This framework accurately reproduces the boundary conformal field theory's (CFT) two- and three-point correlation functions, while considering the image of any bulk operator. Furthermore, we provide an explicit methodology for calculating the correlation functions in an efficient manner. Our findings highlight the physical aspects of the relation between bulk and boundary within the tensor network models, contributing to the understanding and simulation of holographic principles in quantum information.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2024-09-03T16:24:18Z</published>
+    <arxiv:comment>21 pages, 12 figures</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <arxiv:journal_ref>Phys. Rev. D 111, 026006 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Rafał Bistroń</name>
+    </author>
+    <author>
+      <name>Mykhailo Hontarenko</name>
+    </author>
+    <author>
+      <name>Karol Życzkowski</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.111.026006</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.111.026006" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2005.07189v1</id>
+    <title>Thermal states are vital: Entanglement Wedge Reconstruction from Operator-Pushing</title>
+    <updated>2020-05-14T17:59:59Z</updated>
+    <link href="https://arxiv.org/abs/2005.07189v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2005.07189v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We give a general construction of a setup that verifies bulk reconstruction, conservation of relative entropies, and equality of modular flows between the bulk and the boundary, for infinite-dimensional systems with operator-pushing. In our setup, a bulk-to-boundary map is defined at the level of the $C^*$-algebras of state-independent observables. We then show that if the boundary dynamics allow for the existence of a KMS state, physically relevant Hilbert spaces and von Neumann algebras can be constructed directly from our framework. Our construction should be seen as a state-dependent construction of the other side of a wormhole and clarifies the meaning of black hole reconstruction claims such as the Papadodimas-Raju proposal. As an illustration, we apply our result to construct a wormhole based on the HaPPY code, which satisfies all properties of entanglement wedge reconstruction.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math.OA" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2020-05-14T17:59:59Z</published>
+    <arxiv:comment>38 pages, 4 figures, 1 table</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Elliott Gesteau</name>
+    </author>
+    <author>
+      <name>Monica Jinwoo Kang</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2112.12468v2</id>
+    <title>Holography, cellulations and error correcting codes</title>
+    <updated>2023-01-06T13:22:13Z</updated>
+    <link href="https://arxiv.org/abs/2112.12468v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2112.12468v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>Quantum error correction codes associated with the hyperbolic plane have been explored extensively in the context of the AdS$_3$/CFT$_2$ correspondence. In this paper we initiate a systematic study of codes associated with holographic geometries in higher dimensions, relating cellulations of the spatial sections of the geometries to stabiliser codes. We construct analogues of the HaPPY code for three-dimensional hyperbolic space (AdS$_4$), using both absolutely maximally entangled (AME) and non-AME codes. These codes are based on uniform regular tessellations of hyperbolic space but we note that AME codes that preserve the discrete symmetry of the polytope of the tessellation do not exist above two dimensions. We also explore different constructions of stabiliser codes for hyperbolic spaces in which the logical information is associated with the boundary and discuss their potential interpretation. We explain how our codes could be applied to interesting classes of holographic dualities based on gravity-scalar theories (such as JT gravity) through toroidal reductions of hyperbolic spaces.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2021-12-23T11:16:56Z</published>
+    <arxiv:comment>65 pages</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Marika Taylor</name>
+    </author>
+    <author>
+      <name>Charles Woodward</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1611.05841v1</id>
+    <title>Living on the Edge: A Toy Model for Holographic Reconstruction of Algebras with Centers</title>
+    <updated>2016-11-17T20:11:43Z</updated>
+    <link href="https://arxiv.org/abs/1611.05841v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1611.05841v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We generalize the Pastawski-Yoshida-Harlow-Preskill (HaPPY) holographic quantum error-correcting code to provide a toy model for bulk gauge fields or linearized gravitons. The key new elements are the introduction of degrees of freedom on the links (edges) of the associated tensor network and their connection to further copies of the HaPPY code by an appropriate isometry. The result is a model in which boundary regions allow the reconstruction of bulk algebras with central elements living on the interior edges of the (greedy) entanglement wedge, and where these central elements can also be reconstructed from complementary boundary regions. In addition, the entropy of boundary regions receives both Ryu-Takayanagi-like contributions and further corrections that model the $\frac{δ\text{Area}}{4G_N}$ term of Faulkner, Lewkowycz, and Maldacena. Comparison with Yang-Mills theory then suggests that this $\frac{δ\text{Area}}{4G_N}$ term can be reinterpreted as a part of the bulk entropy of gravitons under an appropriate extension of the physical bulk Hilbert space.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2016-11-17T20:11:43Z</published>
+    <arxiv:comment>20 pages, 11 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>William Donnelly</name>
+    </author>
+    <author>
+      <name>Ben Michel</name>
+    </author>
+    <author>
+      <name>Donald Marolf</name>
+    </author>
+    <author>
+      <name>Jason Wien</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP04(2017)093</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP04(2017)093" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2504.00096v1</id>
+    <title>On Infinite Tensor Networks, Complementary Recovery and Type II Factors</title>
+    <updated>2025-03-31T18:00:09Z</updated>
+    <link href="https://arxiv.org/abs/2504.00096v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2504.00096v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We initiate a study of local operator algebras at the boundary of infinite tensor networks, using the mathematical theory of inductive limits. In particular, we consider tensor networks in which each layer acts as a quantum code with complementary recovery, a property that features prominently in the bulk-to-boundary maps intrinsic to holographic quantum error-correcting codes. In this case, we decompose the limiting Hilbert space and the algebras of observables in a way that keeps track of the entanglement in the network. As a specific example, we describe this inductive limit for the holographic HaPPY code model and relate its algebraic and error-correction features. We find that the local algebras in this model are given by the hyperfinite type II$_\infty$ factor. Next, we discuss other networks that build upon this framework and comment on a connection between type II factors and stabilizer circuits. We conclude with a discussion of MERA networks in which complementary recovery is broken. We argue that this breaking possibly permits a limiting type III von Neumann algebra, making them more suitable ansätze for approximating subregions of quantum field theories.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-03-31T18:00:09Z</published>
+    <arxiv:comment>20 + 9 pages, 16 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>J. Phys. A: Math. Theor. 58 435301 (2025)</arxiv:journal_ref>
+    <author>
+      <name>Wissam Chemissany</name>
+    </author>
+    <author>
+      <name>Elliott Gesteau</name>
+    </author>
+    <author>
+      <name>Alexander Jahn</name>
+    </author>
+    <author>
+      <name>Daniel Murphy</name>
+    </author>
+    <author>
+      <name>Leo Shaposhnik</name>
+    </author>
+    <arxiv:doi>10.1088/1751-8121/ae0edd</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1088/1751-8121/ae0edd" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2607.12047v1</id>
+    <title>Observation of gravity-like signatures in holographic codes on a quantum computer</title>
+    <updated>2026-07-13T18:03:31Z</updated>
+    <link href="https://arxiv.org/abs/2607.12047v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2607.12047v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>The unification of quantum mechanics and general relativity remains one of the major open problems of theoretical physics. The Anti-de Sitter/Conformal Field Theory (AdS/CFT) correspondence provides a valuable theoretical framework for this effort via a holographic duality between a theory of quantum gravity in asymptotically AdS spacetime and a conformal quantum field theory on the lower-dimensional boundary. Here, we implement a toy model of this duality called the HaPPY code, a quantum error-correcting code in the form of a tensor network with hyperbolic entanglement patterns, on a trapped-ion quantum computer. We present the first experimental confirmation of the Faulkner-Lewkowycz-Maldacena formula in this model - a key test of the holographic correspondence. We then enrich it with non-stabilizerness, or magic, and observe entropic precursors expected of emergent gravity. Finally, we present and measure a code construction whose entropic behavior is reminiscent of a highly quantum wormhole. Our experiments illustrate how quantum computers can serve as testbeds for modeling the emergence of spacetime.</summary>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2026-07-13T18:03:31Z</published>
+    <arxiv:comment>32 pages, 26 figures, 7 tables</arxiv:comment>
+    <arxiv:primary_category term="quant-ph"/>
+    <author>
+      <name>Debopriyo Biswas</name>
+    </author>
+    <author>
+      <name>Gong Cheng</name>
+    </author>
+    <author>
+      <name>Krishnanand Karthikeyan</name>
+    </author>
+    <author>
+      <name>Diana Muñoz-Valencia</name>
+    </author>
+    <author>
+      <name>Vincent P. Su</name>
+    </author>
+    <author>
+      <name>Hrant Gharibyan</name>
+    </author>
+    <author>
+      <name>Daiwei Zhu</name>
+    </author>
+    <author>
+      <name>Grant Salton</name>
+    </author>
+    <author>
+      <name>Evgeny Epifanovsky</name>
+    </author>
+    <author>
+      <name>Martin Roetteler</name>
+    </author>
+    <author>
+      <name>Christopher Monroe</name>
+    </author>
+    <author>
+      <name>John Preskill</name>
+    </author>
+    <author>
+      <name>Norbert M. Linke</name>
+    </author>
+    <author>
+      <name>ChunJun Cao</name>
+    </author>
+    <author>
+      <name>Crystal Noel</name>
+    </author>
+  </entry>
+</feed>

@@ -1,0 +1,176 @@
+start 2026-11-25T08:29:59-06:00
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 3:33.68
+	Maximum resident set size (kbytes): 3528540
+EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:58.04
+	Maximum resident set size (kbytes): 5304912
+EXIT 0
+row 00 2026-11-25T08:35:31-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:15.79
+	Maximum resident set size (kbytes): 5404068
+EXIT 0
+row 01 2026-11-25T08:37:47-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:54.56
+	Maximum resident set size (kbytes): 5398000
+EXIT 0
+row 02 2026-11-25T08:39:41-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:47.72
+	Maximum resident set size (kbytes): 5450272
+EXIT 0
+row 03 2026-11-25T08:41:29-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:37.43
+	Maximum resident set size (kbytes): 5742900
+EXIT 0
+row 04 2026-11-25T08:43:07-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:35.11
+	Maximum resident set size (kbytes): 6523448
+EXIT 0
+row 05 2026-11-25T08:44:42-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:38.18
+	Maximum resident set size (kbytes): 5703368
+EXIT 0
+row 06 2026-11-25T08:46:20-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:15.04
+	Maximum resident set size (kbytes): 6596952
+EXIT 0
+row 07 2026-11-25T08:47:35-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.57
+	Maximum resident set size (kbytes): 6552308
+EXIT 0
+row 08 2026-11-25T08:48:43-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.11
+	Maximum resident set size (kbytes): 6606904
+EXIT 0
+row 09 2026-11-25T08:50:09-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:22.13
+	Maximum resident set size (kbytes): 6589108
+EXIT 0
+row 10 2026-11-25T08:51:31-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.05
+	Maximum resident set size (kbytes): 6739200
+EXIT 0
+row 11 2026-11-25T08:52:38-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:10.54
+	Maximum resident set size (kbytes): 6876152
+EXIT 0
+row 12 2026-11-25T08:53:49-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.42
+	Maximum resident set size (kbytes): 6727660
+EXIT 0
+row 13 2026-11-25T08:54:57-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.80
+	Maximum resident set size (kbytes): 6618456
+EXIT 0
+row 14 2026-11-25T08:56:06-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:14.86
+	Maximum resident set size (kbytes): 6745712
+EXIT 0
+row 15 2026-11-25T08:57:21-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.39
+	Maximum resident set size (kbytes): 6640552
+EXIT 0
+row 16 2026-11-25T08:58:30-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.68
+	Maximum resident set size (kbytes): 6589452
+EXIT 0
+row 17 2026-11-25T08:59:39-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:57.96
+	Maximum resident set size (kbytes): 5689996
+EXIT 0
+row 18 2026-11-25T09:01:37-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:19.11
+	Maximum resident set size (kbytes): 6874536
+EXIT 0
+row 19 2026-11-25T09:02:56-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:01.73
+	Maximum resident set size (kbytes): 6767780
+EXIT 0
+row 20 2026-11-25T09:03:58-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:58.39
+	Maximum resident set size (kbytes): 6633880
+EXIT 0
+row 21 2026-11-25T09:04:56-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:13.29
+	Maximum resident set size (kbytes): 6764572
+EXIT 0
+row 22 2026-11-25T09:06:10-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.06
+	Maximum resident set size (kbytes): 6463940
+EXIT 0
+row 23 2026-11-25T09:07:17-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:07.05
+	Maximum resident set size (kbytes): 6596728
+EXIT 0
+row 24 2026-11-25T09:08:24-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:04.50
+	Maximum resident set size (kbytes): 6765180
+EXIT 0
+row 25 2026-11-25T09:09:28-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:26.63
+	Maximum resident set size (kbytes): 6451028
+EXIT 0
+row 26 2026-11-25T09:10:55-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:06.20
+	Maximum resident set size (kbytes): 6757112
+EXIT 0
+row 27 2026-11-25T09:12:01-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:50.74
+	Maximum resident set size (kbytes): 6643324
+EXIT 0
+row 28 2026-11-25T09:12:52-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:48.08
+	Maximum resident set size (kbytes): 6776304
+EXIT 0
+row 29 2026-11-25T09:13:40-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:44.89
+	Maximum resident set size (kbytes): 6760548
+EXIT 0
+row 30 2026-11-25T09:14:25-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:57.27
+	Maximum resident set size (kbytes): 6605168
+EXIT 0
+row 31 2026-11-25T09:15:22-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:19.27
+	Maximum resident set size (kbytes): 5849200
+EXIT 0
+row 32 2026-11-25T09:16:42-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:13.22
+	Maximum resident set size (kbytes): 5788840
+EXIT 0
+row 33 2026-11-25T09:17:55-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:15.92
+	Maximum resident set size (kbytes): 5898768
+EXIT 0
+row 34 2026-11-25T09:19:11-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:13.39
+	Maximum resident set size (kbytes): 5827332
+EXIT 0
+row 35 2026-11-25T09:20:24-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:23.38
+	Maximum resident set size (kbytes): 5908940
+EXIT 0
+row 36 2026-11-25T09:21:48-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:09.08
+	Maximum resident set size (kbytes): 5879280
+EXIT 0
+row 37 2026-11-25T09:22:57-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.14
+	Maximum resident set size (kbytes): 5478876
+EXIT 0
+row 38 2026-11-25T09:24:08-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:35.95
+	Maximum resident set size (kbytes): 5794724
+EXIT 0
+row 39 2026-11-25T09:25:44-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:15.64
+	Maximum resident set size (kbytes): 5820380
+EXIT 0
+row 40 2026-11-25T09:26:59-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.78
+	Maximum resident set size (kbytes): 5842176
+EXIT 0
+row 41 2026-11-25T09:28:11-06:00 EXIT 0
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.38
+	Maximum resident set size (kbytes): 3498024
+EXIT 0
+done 2026-11-25T09:28:33-06:00

@@ -1,0 +1,9 @@
+2026-11-25T12:30:22-06:00
+LEAN_PATH=<lake env> /home/openclaw/.elan/toolchains/leanprover--lean4---v4.36.0-rc2/bin/lean timing/T4_42_indep_bit.lean (timeout -s KILL 900s; lean is the direct child of time)
+	User time (seconds): 2.62
+	System time (seconds): 6.50
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:11.61
+	Maximum resident set size (kbytes): 3512452
+	Exit status: 0
+EXIT 0
+2026-11-25T12:31:33-06:00

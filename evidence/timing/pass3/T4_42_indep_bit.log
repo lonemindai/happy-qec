@@ -1,0 +1,21 @@
+2026-11-25T10:01:54-06:00
+lake env lean -Dprofiler=true -Dprofiler.threshold=1 /home/openclaw/.openclaw/workspace-einstein/happy-qec/timing/T4_42_indep_bit.lean (timeout 900s)
+cumulative profiling times:
+	attribute application 0.00968ms
+	declTypeLinter 3.87ms
+	elaboration 39.9ms
+	fix level params 0.00645ms
+	import 56.2s
+	initialization 62ms
+	instantiate metavars 0.00812ms
+	interpretation 428ms
+	linting 23.5ms
+	module linting 0.0254ms
+	parsing 0.529ms
+	process pre-definitions 0.234ms
+	share common exprs 0.0164ms
+	tactic execution 0.417ms
+	tacticAnalysis 3.34ms
+	type checking 1.04s
+	typeclass inference 0.434ms
+EXIT 0

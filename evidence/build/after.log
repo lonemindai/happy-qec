@@ -1,0 +1,20 @@
+wait 2026-11-25T08:37:49-06:00
+rtrows finished 2026-11-25T09:29:02-06:00
+error: HappyQEC/Signs.lean:25:65: unsolved goals
+error: HappyQEC/Signs.lean:30:42: Unknown identifier `toSymplectic`
+error: HappyQEC/Signs.lean:31:44: Unknown identifier `toSymplectic`
+error: HappyQEC/Signs.lean:33:44: Unknown identifier `toSymplectic`
+error: HappyQEC/Signs.lean:34:18: Unknown identifier `toSymplectic`
+error: HappyQEC/Signs.lean:31:89: unsolved goals
+error: HappyQEC/Signs.lean:55:32: Unknown identifier `image_listToSet_eq_of_operators_eq`
+error: HappyQEC/Signs.lean:51:66: unsolved goals
+error: build failed
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:07.06
+	Maximum resident set size (kbytes): 3512632
+EXIT 1
+error: HappyQEC/Tile.lean:184:4: Tactic `rfl` failed: The left-hand side
+error: build failed
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:20.43
+	Maximum resident set size (kbytes): 4453648
+EXIT 1
+done 2026-11-25T09:49:20-06:00

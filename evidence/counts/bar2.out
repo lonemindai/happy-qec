@@ -1,0 +1,50 @@
+'HappyQEC.pairwise_commute_of_allCommuteB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.checkMatrix_map_elemOfMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.rowsLinearIndependent_of_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.zeroColsMat_map_elemOfMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.rank_of_certRankB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.contracted_from_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.MinCut.cutCertOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_of_certRankB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.regionOK_sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.Tile.perfectB_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.Tile.tile_matches_fiveQubit' depends on axioms: [propext]
+'HappyQEC.Tile.mulVec_opOfMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.Tile.T513_is_stabilizer_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.vecOf_eq_chainOfMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.ofRows_row_eq_chainOfMask' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.popc_eq_bitCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+bridge theorems with axiom lines: 16 of 16
+data theorems about the tile rows (not bridges; conjuncts of happy_rt):
+'HappyQEC.legs_partition' does not depend on any axioms
+'HappyQEC.tileRows_layout' depends on axioms: [propext]
+unbridged kernel checks left (T513_stabilizer_min_weight, pauliAct): 0
+file                              check_s     elab_s   tactic_s   kernel_s   import_s   exit
+T0_baseline                         0.003      0.002      0.000      0.000     10.200      0
+T1_513_commute_bit                  0.034      0.009      0.007      0.010      2.050      0
+T1_513_commute_qec                  0.144      0.007      0.090      0.043      2.070      0
+T2_513_indep_bit                    0.043      0.005      0.009      0.027      2.360      0
+T2_513_indep_qec                    0.327      0.003      0.267      0.057      2.040      0
+T3_42_commute_bit                   0.325      0.006      0.001      0.315      2.510      0
+T3_42_commute_qec                 115.427      0.224     68.100     47.100      2.630      0
+T4_42_indep_bit                     1.081      0.040      0.000      1.040     56.200      0
+T5_tile_commute_bit                 0.197      0.140      0.025      0.023      2.410      0
+T5_tile_commute_qec                 0.376      0.050      0.194      0.124      2.470      0
+T6_tile_commute_maskonly            0.027      0.011      0.000      0.003      2.920      0
+T6_tile_commute_maskonly_qec        0.227      0.009      0.130      0.084      1.940      0
+T4 qec pass4 (lean timed directly):
+Command terminated by signal 9
+	User time (seconds): 52.84
+	System time (seconds): 53.30
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:20.10
+	Maximum resident set size (kbytes): 12320320
+EXIT 137
+Command terminated by signal 9
+	User time (seconds): 48.74
+	System time (seconds): 36.37
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:30.74
+	Maximum resident set size (kbytes): 12373244
+EXIT 137
+KILL pid=1731096 python3 8968MB
+KILL pid=2038996 lean 13924MB
+KILL pid=2044411 lean 12082MB

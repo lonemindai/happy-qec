@@ -1,0 +1,7 @@
+Nov 25 12:30:12 Abraham systemd[451]: Started t4direct.service - /home/openclaw/.openclaw/workspace-einstein/happy-qec/./timing-direct.sh timing/T4_42_indep_bit.lean timing/T4_42_indep_qec.lean.
+Nov 25 12:32:57 Abraham python3[414047]: 2026-11-25T12:32:56-0600 avail=1453 swapfree=0 psi=48.32 cands=6 trip=True KILL pid=1731096 python3 8968MB
+Nov 25 12:33:51 Abraham python3[414047]: 2026-11-25T12:33:51-0600 avail=1214 swapfree=3926 psi=30.27 cands=5 trip=True KILL pid=2038996 lean 13924MB
+Nov 25 12:33:54 Abraham systemd[451]: t4direct.service: Consumed 1min 59.563s CPU time, 10.6G memory peak, 1.2G memory swap peak.
+Nov 25 12:35:10 Abraham systemd[451]: Started t4qec.service - /home/openclaw/.openclaw/workspace-einstein/happy-qec/./timing-direct.sh timing/T4_42_indep_qec.lean.
+Nov 25 12:36:49 Abraham python3[414047]: 2026-11-25T12:36:49-0600 avail=1393 swapfree=5352 psi=31.32 cands=5 trip=True KILL pid=2044411 lean 12082MB
+Nov 25 12:36:50 Abraham systemd[451]: t4qec.service: Consumed 1min 29.014s CPU time, 5.9G memory peak, 0B memory swap peak.

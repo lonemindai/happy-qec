@@ -1,0 +1,21 @@
+2026-11-25T09:59:20-06:00
+lake env lean -Dprofiler=true -Dprofiler.threshold=1 /home/openclaw/.openclaw/workspace-einstein/happy-qec/timing/T1_513_commute_bit.lean (timeout 900s)
+cumulative profiling times:
+	attribute application 0.00698ms
+	declTypeLinter 5.42ms
+	elaboration 9.12ms
+	fix level params 0.0101ms
+	import 2.05s
+	initialization 29.8ms
+	instantiate metavars 0.00887ms
+	interpretation 263ms
+	linting 2.29ms
+	module linting 0.0726ms
+	parsing 0.706ms
+	process pre-definitions 0.216ms
+	share common exprs 0.0426ms
+	tactic execution 6.84ms
+	tacticAnalysis 3.42ms
+	type checking 10.2ms
+	typeclass inference 7.69ms
+EXIT 0

@@ -1,0 +1,36 @@
+run 2026-11-25T18:36:37Z via https://export.arxiv.org/api/query
+Q1 total=10 bytes=17144 :: all:"HaPPY code"
+    2005.05971v1 | The infinite-dimensional HaPPY code: entanglement wedge reconstruction and dynamics
+    2510.08520v1 | Tripartite entanglement in the HaPPY code is not holographic
+    2409.02029v2 | Bulk-boundary correspondence from hyper-invariant tensor networks
+    2005.07189v1 | Thermal states are vital: Entanglement Wedge Reconstruction from Operator-Pushing
+    2112.12468v2 | Holography, cellulations and error correcting codes
+    1611.05841v1 | Living on the Edge: A Toy Model for Holographic Reconstruction of Algebras with Centers
+    2504.00096v1 | On Infinite Tensor Networks, Complementary Recovery and Type II Factors
+    2607.12047v1 | Observation of gravity-like signatures in holographic codes on a quantum computer
+Q2 total=0 bytes=985 :: all:"holographic code" AND (all:Lean OR all:Coq OR all:Isabelle OR all:"proof assistant" OR all:"formal verification" OR all:"formally verified")
+Q3 total=1 bytes=2963 :: all:"perfect tensor" AND (all:Lean OR all:Coq OR all:Isabelle OR all:"proof assistant" OR all:formalization OR all:"formally verified")
+    2503.15698v2 | Absolutely Maximal Entanglement in Continuous Variables
+Q4 total=23 bytes=15911 :: all:"Ryu-Takayanagi" AND (all:Lean OR all:Coq OR all:"proof assistant" OR all:formalization OR all:"formally verified" OR all:"machine-checked")
+    2508.14877v1 | Proof of a Generalized Ryu-Takayanagi Conjecture
+    1711.09941v1 | Ryu-Takayanagi Formula for Symmetric Random Tensor Networks
+    1902.10161v3 | A geodesic Witten diagram description of holographic entanglement entropy and its quantum corrections
+    2506.02786v3 | Entanglement Entropy of Conformal Field Theory in All Dimensions
+    1802.10103v1 | The Holographic Shape of Entanglement and Einstein's Equations
+    2508.18941v2 | Bit Threads: From Entanglement to Geometric Entropies
+    1907.08126v1 | Lectures on entanglement entropy in field theory and holography
+    2508.14478v2 | Toward a Consistent Definition of Holographic Entanglement Entropy in de Sitter Space
+Q5 total=2 bytes=5424 :: all:stabilizer AND all:entropy AND (all:"proof assistant" OR all:"Lean 4" OR all:mathlib OR all:"machine-checked" OR all:Isabelle OR all:Coq)
+    2610.26814v1 | Rényi Multi-entropy for Stabilizer States: A Finite Field Gauss Sum Problem
+    2609.35865v1 | PACT: Pairwise-Anchored Calibrated Tuning for Single-Token Typed Decisions
+Q6 total=2 bytes=5097 :: all:"tensor network" AND (all:"Lean 4" OR all:mathlib OR all:"proof assistant" OR all:"machine-checked")
+    2611.11049v1 | Bridging Gaps with Tensor Networks: From the Haldane Gap and Beyond
+    2607.07857v1 | Multi-agent Autoformalization of Tensor Network Theory
+Q7 total=6 bytes=14341 :: all:"quantum error correction" AND (all:"Lean 4" OR all:mathlib OR all:"proof assistant")
+    2611.12985v2 | Parametric Proof-Carrying Compilation for Quantum Error-Correction
+    2605.16523v1 | End-to-End Formalization of Quantum Error Correction
+    2610.03214v2 | Quantum error-correcting code parameters, checkable by a certificate of provable size
+    2504.07732v3 | Efficient Formal Verification of Quantum Error Correcting Programs
+    2302.07973v1 | Verification of Nondeterministic Quantum Programs
+    2510.20728v3 | Co-Designing Quantum Codes with Transversal Diagonal Gates via Multi-Agent Systems
+Q8 total=0 bytes=747 :: all:"holographic" AND all:"Lean 4"

@@ -1,0 +1,100 @@
+== /home/openclaw/.openclaw/workspace-einstein/happy-qec/.lake/packages/QEC  commit 47876ae4e0e204e850ae30993d12a3c22c6e4511  run 2026-11-25T15:50:52-06:00  lean files: 216  toolchain: leanprover/lean4:v4.36.0-rc2
+  mathlib rev in its lake-manifest.json: 527b85abc1b6f08038d22339005d98d5233dc7e8
+  HaPPY                                            files=0
+  happy (-i)                                       files=0
+  holograph (-i)                                   files=0
+  perfect.?tensor (-i)                             files=0
+  \bRyu\b|Takayanagi (-i)                          files=0
+  min.?cut|mincut (-i)                             files=0
+  stabili[sz]er (-i)                               files=208
+      e.g. scripts/RankCertificateGen.lean
+  stabili[sz]er.*entropy|entropy.*stabili[sz]er (-i) files=0
+  von.?Neumann|Sᵥₙ|vonNeumann (-i)             files=0
+  partial.?trace|traceLeft|traceRight|ptrace (-i)  files=0
+  symplectic (-i)                                  files=52
+      e.g. scripts/RankCertificateGen.lean
+  Pauli (-i)                                       files=134
+      e.g. scripts/RankCertificateGen.lean
+  vonNeumannEntropy (-i)                           files=0
+  partialTrace (-i)                                files=0
+  StabilizerCode (-i)                              files=67
+      e.g. scripts/RankCertificateGen.lean
+== /home/openclaw/.openclaw/workspace-einstein/happy-qec/.lake/packages/mathlib  commit 527b85abc1b6f08038d22339005d98d5233dc7e8  run 2026-11-25T15:50:57-06:00  lean files: 9318  toolchain: leanprover/lean4:v4.36.0-rc2
+  mathlib rev in its lake-manifest.json: none (no mathlib entry)
+  HaPPY                                            files=0
+  happy (-i)                                       files=12
+      e.g. Mathlib/Order/Hom/WithTopBot.lean
+  holograph (-i)                                   files=0
+  perfect.?tensor (-i)                             files=0
+  \bRyu\b|Takayanagi (-i)                          files=0
+  min.?cut|mincut (-i)                             files=0
+  stabili[sz]er (-i)                               files=69
+      e.g. Mathlib/RingTheory/IsGaloisGroup/Basic.lean
+  stabili[sz]er.*entropy|entropy.*stabili[sz]er (-i) files=0
+  von.?Neumann|Sᵥₙ|vonNeumann (-i)             files=29
+      e.g. Mathlib/Order/ConditionallyCompletePartialOrder/Defs.lean
+  partial.?trace|traceLeft|traceRight|ptrace (-i)  files=1
+      e.g. Mathlib/Tactic/Linter/FlexibleLinter.lean
+  symplectic (-i)                                  files=5
+      e.g. Mathlib/LinearAlgebra/SymplecticGroup.lean
+  Pauli (-i)                                       files=23
+      e.g. Mathlib/Combinatorics/SimpleGraph/Partition.lean
+  vonNeumannEntropy (-i)                           files=0
+  partialTrace (-i)                                files=0
+  StabilizerCode (-i)                              files=0
+== /tmp/pa-clones/physlib  commit 63250d48dc796f669f04043fcd5c2a1ce36e12e4  run 2026-11-25T15:56:27-06:00  lean files: 1666  toolchain: leanprover/lean4:v4.36.0
+  mathlib rev in its lake-manifest.json: fc4f59e577feb1a4956671bc04ac18aaaf8cd842
+  HaPPY                                            files=0
+  happy (-i)                                       files=0
+  holograph (-i)                                   files=0
+  perfect.?tensor (-i)                             files=0
+  \bRyu\b|Takayanagi (-i)                          files=0
+  min.?cut|mincut (-i)                             files=0
+  stabili[sz]er (-i)                               files=11
+      e.g. PhyslibAlpha/CondensedMatter/Bloch/Hypercubic.lean
+  stabili[sz]er.*entropy|entropy.*stabili[sz]er (-i) files=0
+  von.?Neumann|Sᵥₙ|vonNeumann (-i)             files=13
+      e.g. PhyslibAlpha/ProbabilisticTheory/WStarAlgebra/Mathlib.lean
+  partial.?trace|traceLeft|traceRight|ptrace (-i)  files=13
+      e.g. PhyslibAlpha/QuantumMechanics/StinespringDilation.lean
+  symplectic (-i)                                  files=7
+      e.g. PhyslibAlpha/Particles/StandardModel/LocalFieldAlgebra/FermionSector/MassWeight/MassDimLTEight.lean
+  Pauli (-i)                                       files=49
+      e.g. PhyslibAlpha/ProbabilisticTheory/Representation/Schur.lean
+  vonNeumannEntropy (-i)                           files=0
+  partialTrace (-i)                                files=2
+      e.g. PhyslibAlpha/QuantumMechanics/StinespringDilation.lean
+  StabilizerCode (-i)                              files=0
+== /tmp/pa-clones/TNLean  commit 50c33d0fe0180fd99748f5c58ac36d80c8955397  run 2026-11-25T15:56:36-06:00  lean files: 4819  toolchain: leanprover/lean4:v4.36.0-rc1
+  mathlib rev in its lake-manifest.json: 625d8914199bc567cca9b91f90e8e5afafa5ae51
+  HaPPY                                            files=0
+  happy (-i)                                       files=0
+  holograph (-i)                                   files=0
+  perfect.?tensor (-i)                             files=0
+  \bRyu\b|Takayanagi (-i)                          files=0
+  min.?cut|mincut (-i)                             files=0
+  stabili[sz]er (-i)                               files=14
+      e.g. TNLean/MPS/FundamentalTheorem/OperatorGroup/DomainWallFamily.lean
+  stabili[sz]er.*entropy|entropy.*stabili[sz]er (-i) files=0
+  von.?Neumann|Sᵥₙ|vonNeumann (-i)             files=81
+      e.g. verification/area-law/Challenge.lean
+  partial.?trace|traceLeft|traceRight|ptrace (-i)  files=187
+      e.g. verification/area-law/Challenge.lean
+  symplectic (-i)                                  files=9
+      e.g. TNLean/Algebra.lean
+  Pauli (-i)                                       files=70
+      e.g. TNLean/MPS/FundamentalTheorem/TimeReversalIndex.lean
+  vonNeumannEntropy (-i)                           files=71
+      e.g. verification/area-law/Solution.lean
+  partialTrace (-i)                                files=151
+      e.g. TNLean/MPS/AreaLaw/ProjectorFactorization/IntervalMutualInformation.lean
+  StabilizerCode (-i)                              files=0
+== cited locations (PRIOR-ART row 4): physlib von Neumann entropy definition
+    QuantumInfo/Entropy/VonNeumann.lean:72:def Sᵥₙ (ρ : MState d) : ℝ :=
+== row 6: /tmp/pa-yoneda/tnq.pdf  sha256 abbb6142b4684fa629c3e6dc945a468e8d473fc8c2dd87b957a3d1b46d223e20  (text by PyMuPDF; every occurrence of 'Lean', with context)
+  chars 61727 | occurrences of Lean: 1 | occurrences of theorem prover / proof assistant / mathlib: 0
+    ...lied inductively along a chain. This is the formal engine of Section 7. It is proved as a Lean4 stub in the program’s formalization layer and checked as an executable property in the Haskell code acco...
+== row 7: git ls-remote https://github.com/jimscarver/QuantumLogicalFramework  run 2026-11-25T15:56:53-06:00
+    remote: Repository not found.
+    fatal: repository 'https://github.com/jimscarver/QuantumLogicalFramework/' not found
+    exit 128

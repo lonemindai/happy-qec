@@ -1,0 +1,9 @@
+2026-11-25T15:39:53-06:00
+grep for sorry / native_decide / axiom declarations / admit in HappyQEC sources
+\bsorry\b                                     hits=0
+native_decide                                 hits=0
+^\s*(private |protected )?axiom\b             hits=0
+\badmit\b                                     hits=0
+implemented_by                                hits=0
+@\[extern                                     hits=0
+files scanned: 56 + HappyQEC.lean + Axioms.lean

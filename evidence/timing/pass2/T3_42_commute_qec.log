@@ -1,0 +1,8 @@
+2026-11-25T09:52:00-06:00
+lake env lean timing/T3_42_commute_qec.lean (timeout 900s, MemoryMax via systemd-run)
+	User time (seconds): 107.44
+	System time (seconds): 20.55
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:50.83
+	Maximum resident set size (kbytes): 4258188
+	Exit status: 0
+EXIT 0

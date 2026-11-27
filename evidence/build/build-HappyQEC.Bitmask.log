@@ -1,0 +1,13 @@
+2026-11-25T12:29:44-06:00
+lake build HappyQEC.Bitmask
+⚠ [6787/6788] Replayed HappyQEC.Bitmask
+warning: HappyQEC/Bitmask.lean:44:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: HappyQEC/Bitmask.lean:46:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: HappyQEC/Bitmask.lean:46:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+Build completed successfully (6788 jobs).
+	Command being timed: "lake build HappyQEC.Bitmask"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.95
+	Maximum resident set size (kbytes): 873856
+	Exit status: 0
+EXIT 0
+compact: 150 lines in, 12 kept, 138 dropped; dropped message headers (warning:/info:/error: lines): 35, of which not from an upstream package (QEC/Mathlib/Batteries/Aesop/Qq): 0

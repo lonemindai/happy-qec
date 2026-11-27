@@ -1,0 +1,13 @@
+2026-11-25T08:17:43-06:00
+lake build HappyQEC.MinCut
+⚠ [4/5] Built HappyQEC.MinCut (966ms)
+warning: HappyQEC/MinCut.lean:110:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: HappyQEC/MinCut.lean:119:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: HappyQEC/MinCut.lean:121:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: HappyQEC/MinCut.lean:130:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+Build completed successfully (5 jobs).
+	Command being timed: "lake build HappyQEC.MinCut"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.73
+	Maximum resident set size (kbytes): 836768
+	Exit status: 0
+EXIT 0

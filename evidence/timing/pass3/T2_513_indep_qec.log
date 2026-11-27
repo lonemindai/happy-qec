@@ -1,0 +1,21 @@
+2026-11-25T09:59:35-06:00
+lake env lean -Dprofiler=true -Dprofiler.threshold=1 /home/openclaw/.openclaw/workspace-einstein/happy-qec/timing/T2_513_indep_qec.lean (timeout 900s)
+cumulative profiling times:
+	attribute application 0.0121ms
+	declTypeLinter 2.51ms
+	elaboration 2.66ms
+	fix level params 0.00491ms
+	import 2.04s
+	initialization 37.8ms
+	instantiate metavars 0.00665ms
+	interpretation 253ms
+	linting 2.56ms
+	module linting 0.0491ms
+	parsing 0.398ms
+	process pre-definitions 11.6ms
+	share common exprs 0.0189ms
+	tactic execution 267ms
+	tacticAnalysis 2.99ms
+	type checking 57ms
+	typeclass inference 0.361ms
+EXIT 0

@@ -1,0 +1,8 @@
+2026-11-25T09:29:42-06:00
+lake env lean timing/T2_513_indep_bit.lean (timeout 900s, MemoryMax via systemd-run)
+	User time (seconds): 2.06
+	System time (seconds): 1.89
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:03.72
+	Maximum resident set size (kbytes): 3501640
+	Exit status: 0
+EXIT 0

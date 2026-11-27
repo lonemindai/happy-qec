@@ -1,0 +1,118 @@
+QECLean commit: 47876ae4e0e204e850ae30993d12a3c22c6e4511   run: 2026-11-25T15:18:03-06:00
+zeroCols / column-zeroing map, kernel                      regex=zeroCols|zero_cols|zeroColumns                QECLean files=0
+support subspace dimension (suppSub)                       regex=suppSub|finrank.*support|support.*finrank     QECLean files=0
+rank-nullity on sympImage restricted                       regex=finrank_map_add|finrank_range_add_finrank_ker QECLean files=7
+    Stabilizer/Framework/Homological/BBBocksteinRank.lean:42:lemma finrank_map_add_finrank_inf_ker (τ : Hb →ₗ[F] Hc) (U : Submodule F Hb) :
+Lagrangian / maximal isotropic / self-orthogonal           regex=lagrang|isotropic|sympOrthogonal.*= *.*sympImage|selfOrthogonal QECLean files=5
+orthogonal of a coordinate subspace                        regex=orthogonal.*suppSub|suppSub.*orthogonal|orthogonal_single QECLean files=0
+count of group elements supported in a region              regex=regionSet|supported.*card|card.*supported|restrict.*card QECLean files=1
+entropy                                                    regex=entropy                                       QECLean files=0
+partial trace / reduced density                            regex=partialTrace|partial_trace|densityMatrix|reducedState QECLean files=0
+perfect tensor                                             regex=perfect                                       QECLean files=1
+min-cut / graph cut                                        regex=minCut|min_cut|IsMinCut                       QECLean files=0
+vecOf / ofRows on masks (F2Mask analogues)                 regex=chainOfMask|ofMask|vecOfMask                  QECLean files=2
+    Stabilizer/Framework/Homological/F2Mask.lean:170:def chainOfMask (M : ℕ) : ι → ZMod 2 := fun i => if M.testBit (e i) then 1 else 0
+    Stabilizer/Framework/Homological/F2Mask.lean:218:lemma chainOfMask_maskOf (x : ι → ZMod 2) : chainOfMask e (maskOf e x) = x := by
+    Stabilizer/Framework/Homological/F2Mask.lean:228:lemma maskOf_chainOfMask {M : ℕ} (hM : M < 2 ^ n) : maskOf e (chainOfMask e M) = M := by
+    Stabilizer/Framework/Homological/F2Mask.lean:238:lemma chainOfMask_zero : chainOfMask e 0 = 0 := by
+    Stabilizer/Framework/Homological/F2Mask.lean:243:lemma chainOfMask_xor (a b : ℕ) :
+Matrix.rank certificate                                    regex=Matrix.rank|rank_eq|RankCertificate           QECLean files=18
+Pauli matrix action on a basis vector (mulVec)             regex=mulVec|toMatrix_apply|toMatrix.*basis         QECLean files=14
+    Stabilizer/Framework/Core/Stabilizer/CodespaceDimension.lean:37:lemma stabilizerSum_mulVec_of_mem (S : StabilizerGroup n) (v : NQubitVec n)
+    Stabilizer/Framework/Core/Stabilizer/Codespace.lean:146:lemma stabilizerSum_mulVec_mem (S : StabilizerGroup n) (v : NQubitVec n) :
+    Stabilizer/Foundations/PauliGroupSingle/Operator.lean:38:noncomputable def toMatrix : PauliOperator → Matrix QubitBasis QubitBasis ℂ
+phase independence of entropy / sympImage                  regex=sympImage.*phase|phase.*sympImage             QECLean files=0
+bits -> single-qubit Pauli constructor                     regex=Bool → Bool → PauliOperator|ofSymplecticSingle|fromSymplectic|ofSymplectic|pauliOfBits QECLean files=0
+QECLean X/Z bit of a Pauli (forward map)                   regex=def xBit|def zBit|def symplecticBit           QECLean files=1
+    Stabilizer/Foundations/BinarySymplectic/RankCertificate.lean:236:def xBit : PauliOperator → Bool
+    Stabilizer/Foundations/BinarySymplectic/RankCertificate.lean:243:def zBit : PauliOperator → Bool
+    Stabilizer/Foundations/BinarySymplectic/RankCertificate.lean:253:def symplecticBit (op : NQubitPauliOperator n) (c : ℕ) : Bool :=
+single-qubit symplectic product table                      regex=symplecticProductSingle_eq|symplecticProductSingle.*xBit QECLean files=1
+    Stabilizer/Foundations/BinarySymplectic/SymplecticInner.lean:40:lemma symplecticProductSingle_eq_zero_iff_commute (P Q : PauliOperator) :
+    Stabilizer/Foundations/BinarySymplectic/SymplecticInner.lean:46:lemma symplecticProductSingle_eq_ite (P Q : PauliOperator)
+
+Every QECLean theorem/lemma whose declaration line mentions finrank or card:
+    Stabilizer/Codes/Iceberg/N.lean:193:lemma xOn_mem_centralizer (m : ℕ) [Fact (2 ≤ m)] {S : Finset (Fin (2 * m))} (hS : Even S.card) :
+    Stabilizer/Codes/Iceberg/N.lean:202:lemma zOn_mem_centralizer (m : ℕ) [Fact (2 ≤ m)] {S : Finset (Fin (2 * m))} (hS : Even S.card) :
+    Stabilizer/Codes/RotatedSurface/CellComplex.lean:260:lemma card_strip {a : ℕ} (h0 : 0 < a) (hL : a < L) : (strip L a).card = 2 := by
+    Stabilizer/Codes/RotatedSurface/CellComplex.lean:433:lemma card_ZInteriorCornerIdx_add_card_XInteriorCornerIdx :
+    Stabilizer/Codes/RotatedSurface/CellComplex.lean:443:theorem card_ZFaceIdx_add_card_XFaceIdx [Fact (Odd L)] :
+    Stabilizer/Codes/RotatedSurface/H1Dimension.lean:140:theorem rsc_finrank_boundaries : dim₂ (B₁ L) = Fintype.card (XFaceIdx L) :=
+    Stabilizer/Codes/_TEMPLATE.lean:148:lemmas are stated for them. `Presentation.toCode` derives the cardinality from
+    Stabilizer/Codes/Small/QuantumHamming.lean:103:theorem even_card_row_inter_row (hr : 3 ≤ r) (a b : Fin r) : Even (row r a ∩ row r b).card := by
+    Stabilizer/Codes/Small/QuantumHamming.lean:131:lemma even_card_row (hr : 3 ≤ r) (a : Fin r) : Even (row r a).card :=
+    Stabilizer/Codes/Small/QuantumHamming.lean:384:lemma card_minWeightSupport (hr : 3 ≤ r) : (minWeightSupport r).card = 3 := by
+    Stabilizer/Codes/Color/Geometry.lean:144:lemma card_faceRow (r : ℕ) : Fintype.card (FaceRow r) = r * (r + 1) / 2 := by
+    Stabilizer/Codes/Color/Geometry.lean:150:theorem card_face (r : ℕ) : Fintype.card (Face r) = numFaces r := by
+    Stabilizer/Codes/Color/Geometry.lean:154:theorem card_qubit (r : ℕ) : Fintype.card (Qubit r) = numQubits r := by
+    Stabilizer/Codes/Color/Geometry.lean:171:lemma card_qubit_eq_two_mul_card_face_add_one (r : ℕ) :
+    Stabilizer/Framework/Homological/ToCode.lean:236:theorem finrank_sympImage_homologicalStabilizerGroup :
+    Stabilizer/Framework/Homological/ToCode.lean:264:theorem finrank_range_cutMap :
+    Stabilizer/Framework/Homological/ToCode.lean:277:theorem finrank_range_dualBoundary :
+    Stabilizer/Framework/Homological/ToCode.lean:287:theorem finrank_dualCycles_eq_dualBoundaries_add_H1 :
+    Stabilizer/Framework/Homological/ToCode.lean:307:theorem finrank_sympImage_eq_numQubits_sub_finrank_H1 :
+    Stabilizer/Framework/Homological/ToCode.lean:322:theorem finrank_H1_le_numQubits : Module.finrank (ZMod 2) X.H1 ≤ X.numQubits := by
+    Stabilizer/Framework/Homological/ToCode.lean:366:theorem finrank_H1_eq_of_presentation (k : ℕ) (hk : k ≤ X.numQubits)
+    Stabilizer/Framework/Homological/F2Mask.lean:263:lemma card_support_eq_bitCount [Fintype ι] (x : ι → ZMod 2) :
+    Stabilizer/Framework/Homological/Code.lean:222:theorem finrank_C0 :
+    Stabilizer/Framework/Homological/Code.lean:227:theorem finrank_C1 :
+    Stabilizer/Framework/Homological/Code.lean:232:theorem finrank_C2 :
+    Stabilizer/Framework/Homological/Code.lean:249:theorem finrank_H1_eq_cycles_sub_boundaries :
+    Stabilizer/Framework/Homological/BBBocksteinRank.lean:42:lemma finrank_map_add_finrank_inf_ker (τ : Hb →ₗ[F] Hc) (U : Submodule F Hb) :
+    Stabilizer/Framework/Homological/BBBocksteinRank.lean:53:theorem finrank_range_comp_add_eq (p : Hc →ₗ[F] Hb) (τ : Hb →ₗ[F] Hc)
+    Stabilizer/Framework/Homological/BBBocksteinRank.lean:67:theorem finrank_sub_le_finrank_range_comp (p : Hc →ₗ[F] Hb) (τ : Hb →ₗ[F] Hc)
+    Stabilizer/Framework/Homological/BBBocksteinRank.lean:76:theorem finrank_range_comp_add_eq_of_ker_le (p : Hc →ₗ[F] Hb) (τ : Hb →ₗ[F] Hc)
+    Stabilizer/Framework/Homological/BBBocksteinRank.lean:85:theorem finrank_range_comp_eq_of_ker_le (p : Hc →ₗ[F] Hb) (τ : Hb →ₗ[F] Hc)
+    Stabilizer/Framework/Homological/BBChainComplex.lean:476:lemma card_support_translate1 (c : G) (v : G × Fin 2 → ZMod 2) :
+    Stabilizer/Framework/Homological/BBChainComplex.lean:523:lemma bbCard_C1 : Fintype.card (G × Fin 2) = bbNumQubits G := by
+    Stabilizer/Framework/Homological/Covering.lean:237:theorem card_support_fiberSum_add_overlap [Fintype I] [Fintype J] [DecidableEq J]
+    Stabilizer/Framework/Homological/Covering.lean:274:theorem card_support_fiberSum_le [Fintype I] [Fintype J] [DecidableEq J]
+    Stabilizer/Framework/Homological/Covering.lean:285:lemma card_filter_eq_two_mul_of_deck_invariant [Fintype I] [Fintype J]
+    Stabilizer/Framework/Homological/Covering.lean:310:theorem card_overlap_eq_two_mul [Fintype I] [Fintype J]
+    Stabilizer/Framework/Homological/Covering.lean:323:theorem card_support_pullback [Fintype I] [Fintype J]
+    Stabilizer/Framework/Homological/BBBocksteinTransport.lean:373:theorem finrank_range_epsH1_eq_of_orderFourLift {Ghat : Type}
+    Stabilizer/Framework/Homological/BBBocksteinTransport.lean:485:theorem finrank_range_epsH1_eq_of_zmod_double
+    Stabilizer/Framework/Homological/BBBocksteinTransport.lean:519:theorem finrank_range_epsH1_eq_of_zmod_double_right
+    Stabilizer/Framework/Homological/Distance.lean:67:lemma card_le_card_support_of_fiber_sum_ne_zero {V κ : Type*} [Fintype V] [Fintype κ]
+    Stabilizer/Framework/Homological/Distance.lean:80:theorem card_le_card_support_of_fiber_parity {V κ : Type*} [Fintype V] [Fintype κ]
+    Stabilizer/Framework/Homological/BBDoubling.lean:147:lemma card_support_four_translates_le {I : Type} [Fintype I] (u b₁ b₂ : I → ZMod 2) :
+    Stabilizer/Framework/Homological/LiftedProduct.lean:297:lemma lpCard_C1 : Fintype.card (Fin 5 × G) = lpNumQubits G := by
+    Stabilizer/Framework/Homological/BBTransferH1.lean:150:theorem finrank_H1_sub_le_finrank_range_epsH1 :
+    Stabilizer/Framework/Homological/BBTransferH1.lean:170:theorem finrank_range_epsH1_add_eq (h : D.BocksteinVanishes) :
+    Stabilizer/Framework/Homological/BBTransferH1.lean:178:theorem finrank_range_epsH1_eq (h : D.BocksteinVanishes) :
+    Stabilizer/Framework/Homological/BBTransferH1.lean:187:theorem finrank_ker_epsH1_eq (h : D.BocksteinVanishes) :
+    Stabilizer/Framework/Homological/SelfDualLogical.lean:29:theorem finrank_syndrome_eq_finrank_checkCombination (H : F → Q → ZMod 2) :
+    Stabilizer/Framework/Homological/BBLogicalQubits.lean:125:theorem finrank_ker_inf_ker_reflect (A B : G → ZMod 2) :
+    Stabilizer/Framework/Homological/BBLogicalQubits.lean:150:theorem finrank_H1_bbChainComplex (A B : G → ZMod 2) :
+    Stabilizer/Framework/Symplectic/SymplecticOrthogonal.lean:178:lemma finrank_sup_span_pair {V : Submodule (ZMod 2) (Fin (n + n) → ZMod 2)}
+    Stabilizer/Framework/Symplectic/SymplecticImage.lean:88:theorem card_eq_two_pow_finrank (S : StabilizerGroup n) :
+    Stabilizer/Framework/Symplectic/SymplecticImage.lean:117:theorem card_eq_two_pow_finrank_span_of_toSubgroup_eq_closure (S : StabilizerGroup n)
+    Stabilizer/Framework/Symplectic/SymplecticImage.lean:129:theorem card_closure_eq_two_pow_finrank_span (G : Set (NQubitPauliGroupElement n))
+    Stabilizer/Framework/Symplectic/SymplecticImage.lean:143:theorem StabilizerCode.finrank_sympImage {k : ℕ} (C : StabilizerCode n k) :
+    Stabilizer/Framework/Symplectic/SymplecticImage.lean:162:theorem card_closure_eq_two_pow_length (L : List (NQubitPauliGroupElement n))
+    Stabilizer/Framework/Symplectic/Presentation.lean:112:theorem card_closure :
+    Stabilizer/Framework/Core/CSS/CSSDistance.lean:292:lemma weight_zOn (S : Finset (Fin n)) : weight (zOn S) = S.card := by
+    Stabilizer/Framework/Core/CSS/CSSDistance.lean:296:lemma weight_xOn (S : Finset (Fin n)) : weight (xOn S) = S.card := by
+    Stabilizer/Framework/Core/CSS/CSSDistance.lean:391:lemma even_card_pair {a b : Fin n} (hab : a ≠ b) : Even ({a, b} : Finset (Fin n)).card :=
+    Stabilizer/Framework/Core/Stabilizer/CodespaceDimension.lean:71:theorem finrank_codespace_mul_card (S : StabilizerGroup n) :
+    Stabilizer/Framework/Core/Stabilizer/CodespaceDimension.lean:81:theorem StabilizerCode.finrank_codespace {n k : ℕ} (C : StabilizerCode n k) :
+
+QECLean names called by the local proofs (Entropy, Symmetry, Signs, Support, Network, Tile):
+      2 StabilizerGroup.mem_sympImage_iff
+      1 StabilizerGroup.sympImage_eq_span_of_toSubgroup_eq_closure
+      1 StabilizerGroup.sympImage_le_sympOrthogonal
+      2 StabilizerGroup.sympImage_mkStabilizerFromGenerators
+      1 StabilizerGroup.toSymplectic_injOn
+      2 code_has_distance_three
+      1 commutes_iff_symplectic_inner_zero
+      4 finrank_sympImage
+      2 linearIndependent_rows_of_mul_eq_one
+      2 mul_certMatrix_eq_one
+     11 rowMask
+      3 sympBilinForm_nondegenerate
+      1 sympImage_le_sympOrthogonal
+      1 sympOrthogonal_sup
+      4 sympSpan
+      1 sympSpan_eq_span_list
+      3 testBit_ofBitsFrom
+      2 toSymplectic_eq_ite

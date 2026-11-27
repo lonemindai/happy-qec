@@ -1,0 +1,16 @@
+2026-11-25T09:57:17-06:00
+lake build HappyQEC.Support
+⚠ [6787/6794] Replayed HappyQEC.Bitmask
+warning: HappyQEC/Bitmask.lean:44:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: HappyQEC/Bitmask.lean:46:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: HappyQEC/Bitmask.lean:46:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [6791/6794] Replayed HappyQEC.Entropy
+warning: HappyQEC/Entropy.lean:60:70: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [6793/6794] Built HappyQEC.Support (8.1s)
+warning: HappyQEC/Support.lean:22:24: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+Build completed successfully (6794 jobs).
+	Command being timed: "lake build HappyQEC.Support"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:21.34
+	Maximum resident set size (kbytes): 3341088
+	Exit status: 0
+EXIT 0

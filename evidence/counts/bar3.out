@@ -1,0 +1,23 @@
+ **3a** stabilizer entropy formula or its rank fact | **Partly closed.** Rank fact closed; the identification with von Neumann entropy, 3a(i
+ **3b** certified GF(2) rank | **Closed** 
+ **3c** dropped signs | **Closed for the entropy of the QECLean state** 
+ **3c** integer entries only | **Narrowed, not removed: closed for the HaPPY tile and its complex multiples** 
+ **N** (found in this pass) the contraction rule | **Not closed; ledgered** 
+ **3d** (stretch) general / parametric RT | **Not closed; reported plainly** 
+ledger rows: 6
+'HappyQEC.rank_of_certRankB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.card_regionSet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.card_regionSet_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.regionSet_eq_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_eq_support' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.contracted_from_tiles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.happy_rt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_any_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_boundary_any_phases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.sympImage_lagrangian' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_compl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.stabEntropy_compl_presentation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.Tile.perfectC_of_perfect' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.Tile.perfectC_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HappyQEC.Tile.T513_perfectC' depends on axioms: [propext, Classical.choice, Quot.sound]

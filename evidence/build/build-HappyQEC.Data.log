@@ -1,0 +1,9 @@
+2026-11-25T12:29:48-06:00
+lake build HappyQEC.Data
+Build completed successfully (3 jobs).
+	Command being timed: "lake build HappyQEC.Data"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:01.00
+	Maximum resident set size (kbytes): 835300
+	Exit status: 0
+EXIT 0
+compact: 27 lines in, 8 kept, 19 dropped; dropped message headers (warning:/info:/error: lines): 0, of which not from an upstream package (QEC/Mathlib/Batteries/Aesop/Qq): 0

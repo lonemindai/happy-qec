@@ -1,0 +1,16 @@
+print lines in Axioms.lean: 45
+axiom lines: 45 (of which no axioms at all: 1)
+non-standard axiom lines: 0
+EXIT 0
+\bsorry\b                                     hits=0
+native_decide                                 hits=0
+^\s*(private |protected )?axiom\b             hits=0
+\badmit\b                                     hits=0
+implemented_by                                hits=0
+@\[extern                                     hits=0
+Build completed successfully (6901 jobs).
+EXIT 0
+per-module EXIT 0 rows: 56 of 56; modules=56
+declarations=211 missing=0
+Data.lean built file and part1+part2 hash equal: yes (689f00d8...4dfd; not a delivered file)
+extract header records the same hash: 1 line(s)

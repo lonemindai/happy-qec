@@ -1,0 +1,170 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<feed xmlns:opensearch="http://a9.com/-/spec/opensearch/1.1/" xmlns:arxiv="http://arxiv.org/schemas/atom" xmlns="http://www.w3.org/2005/Atom">
+  <id>https://arxiv.org/api/f5gDAQVxczf3LDLkbEffOb8XcaI</id>
+  <title>arXiv Query: search_query=all:"Ryu-Takayanagi" AND (all:Lean OR all:Coq OR all:"proof assistant" OR all:formalization OR all:"formally verified" OR all:"machine-checked")&amp;id_list=&amp;start=0&amp;max_results=8</title>
+  <updated>2026-11-25T18:36:57Z</updated>
+  <link href="https://arxiv.org/api/query?search_query=all:%22Ryu-Takayanagi%22+AND+(all:Lean+OR+(all:Coq+OR+(all:%22proof+assistant%22+OR+(all:formalization+OR+(all:%22formally+verified%22+OR+all:%22machine-checked%22)))))&amp;start=0&amp;max_results=8&amp;id_list=" type="application/atom+xml"/>
+  <opensearch:itemsPerPage>8</opensearch:itemsPerPage>
+  <opensearch:totalResults>23</opensearch:totalResults>
+  <opensearch:startIndex>0</opensearch:startIndex>
+  <entry>
+    <id>http://arxiv.org/abs/2508.14877v1</id>
+    <title>Proof of a Generalized Ryu-Takayanagi Conjecture</title>
+    <updated>2025-08-20T17:48:29Z</updated>
+    <link href="https://arxiv.org/abs/2508.14877v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.14877v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We derive a generalized version of the Ryu-Takayanagi formula for the entanglement entropy in arbitrary diffeomorphism invariant field theories. We use a recent framework which expresses the measurable quantities of a quantum theory as a weighted sum over paths in the theory's phase space. If this framework is applied to a field theory on a spacetime foliated by a hypersurface $Σ,$ the choice of a codimension-2 surface $B$ without boundary contained in $Σ$ specifies a submanifold in the phase space. For diffeomorphism invariant field theories, a functional integral expression for their density matrices was recently given and then used to derive bounds on phase space volumes in the considered submanifold associated to $B.$ These bounds formalize the gravitational entropy bound. Here, we present an implication of this derivation in that we show the obtained functional integral expression for density matrices to be naturally suited for the replica trick. Correspondingly, we prove a functional integral expression for the associated entanglement entropies and derive a practical prescription for their evaluation to leading order and beyond. An important novelty of our approach is the contact to phase space. This allows us both to obtain a prescription for entanglement entropies in arbitrary diffeomorphism invariant field theories not necessarily possessing a holographic dual as well as to use entanglement entropies to study their phase space structure. In the case of the bulk-boundary correspondence, our prescription consistently reproduces and hence provides a natural and independent proof of the Ryu-Takayanagi formula as well as its various generalizations. These include the covariant holographic entanglement entropy proposal, Dong's proposal for higher-derivative gravity as well as the quantum extremal surface prescription.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="hep-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-20T17:48:29Z</published>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Artem Averin</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1711.09941v1</id>
+    <title>Ryu-Takayanagi Formula for Symmetric Random Tensor Networks</title>
+    <updated>2017-11-27T19:27:16Z</updated>
+    <link href="https://arxiv.org/abs/1711.09941v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1711.09941v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We consider the special case of Random Tensor Networks (RTN) endowed with gauge symmetry constraints on each tensor. We compute the Rènyi entropy for such states and recover the Ryu-Takayanagi (RT) formula in the large bond regime. The result provides first of all an interesting new extension of the existing derivations of the RT formula for RTNs. Moreover, this extension of the RTN formalism brings it in direct relation with (tensorial) group field theories (and spin networks), and thus provides new tools for realizing the tensor network/geometry duality in the context of background independent quantum gravity, and for importing quantum gravity tools in tensor network research.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="math-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2017-11-27T19:27:16Z</published>
+    <arxiv:comment>10 pages, 4 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>Phys. Rev. D 97, 126002 (2018)</arxiv:journal_ref>
+    <author>
+      <name>Goffredo Chirco</name>
+    </author>
+    <author>
+      <name>Daniele Oriti</name>
+    </author>
+    <author>
+      <name>Mingyi Zhang</name>
+    </author>
+    <arxiv:doi>10.1103/PhysRevD.97.126002</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1103/PhysRevD.97.126002" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1902.10161v3</id>
+    <title>A geodesic Witten diagram description of holographic entanglement entropy and its quantum corrections</title>
+    <updated>2019-06-13T15:00:53Z</updated>
+    <link href="https://arxiv.org/abs/1902.10161v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1902.10161v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We use the formalism of geodesic Witten diagrams to study the holographic realization of the conformal block expansion for entanglement entropy of two disjoint intervals. The agreement between the Ryu-Takayanagi formula and the identity block contribution has a dual realization as the product of bulk to boundary propagators. Quantum bulk corrections instead arise from stripped higher order diagrams and back-reaction effects; these are also mapped to the structure for $G_N^0$ terms found in \cite{Faulkner:2013ana}, with the former identified as the bulk entanglement entropy across the Ryu-Takayanagi surfaces. An independent derivation of this last statement is provided by implementing a twist-line formalism in the bulk, and additional checks from the computation of mutual information and single interval entanglement entropy. Finally an interesting correspondence is found between the recently proposed holographic entanglement of purification, and an approximated form for certain $1/c$ Renyi entropies corrections.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-02-26T19:03:51Z</published>
+    <arxiv:comment>25 pages, v3: subsection 3.1 and some clarifications have been added. Matches the version to be published on JHEP</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Andrea Prudenziati</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP06(2019)059</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP06(2019)059" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2506.02786v3</id>
+    <title>Entanglement Entropy of Conformal Field Theory in All Dimensions</title>
+    <updated>2025-10-08T10:13:43Z</updated>
+    <link href="https://arxiv.org/abs/2506.02786v3" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2506.02786v3" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We provide a field-theoretic method to calculate entanglement entropy of CFT in all dimensions. This method works for entangling surfaces of arbitrary shape. The formalism manifests a field-theoretic proof of the Ryu-Takayanagi formula.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-06-03T12:12:31Z</published>
+    <arxiv:comment>V3: modified fig3 and rewrote sec V. V2: Substantially improved for readability. Some clarifications made. 14 pages, 6 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>JHEP01(2026)015</arxiv:journal_ref>
+    <author>
+      <name>Xin Jiang</name>
+    </author>
+    <author>
+      <name>Haitang Yang</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP01(2026)015</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP01(2026)015" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1802.10103v1</id>
+    <title>The Holographic Shape of Entanglement and Einstein's Equations</title>
+    <updated>2018-02-27T19:00:03Z</updated>
+    <link href="https://arxiv.org/abs/1802.10103v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1802.10103v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We study shape-deformations of the entanglement entropy and the modular Hamiltonian for an arbitrary subregion and state (with a smooth dual geometry) in a holographic conformal field theory. More precisely, we study a double-deformation comprising of a shape deformation together with a state deformation, where the latter corresponds to a small change in the bulk geometry. Using a purely gravitational identity from the Hollands-Iyer-Wald formalism together with the assumption of equality between bulk and boundary modular flows for the original, undeformed state and subregion, we rewrite a purely CFT expression for this double deformation of the entropy in terms of bulk gravitational variables and show that it precisely agrees with the Ryu-Takayanagi formula including quantum corrections. As a corollary, this gives a novel, CFT derivation of the JLMS formula for arbitrary subregions in the vacuum, without using the replica trick. Finally, we use our results to give an argument that if a general, asymptotically AdS spacetime satisfies the Ryu-Takayanagi formula for arbitrary subregions, then it must necessarily satisfy the non-linear Einstein equation.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2018-02-27T19:00:03Z</published>
+    <arxiv:comment>37 pages, 3 figures</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Aitor Lewkowycz</name>
+    </author>
+    <author>
+      <name>Onkar Parrikar</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP05(2018)147</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP05(2018)147" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.18941v2</id>
+    <title>Bit Threads: From Entanglement to Geometric Entropies</title>
+    <updated>2026-01-14T09:51:00Z</updated>
+    <link href="https://arxiv.org/abs/2508.18941v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.18941v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>In this work, we attempt to construct bit thread configurations for various backgrounds using expressions from the covariant phase space formalism. We find that when the Ryu-Takayanagi surface is same as the horizon, such expressions are sufficient. In other cases, it differs by gradient of a harmonic function. We explore its relation to Wald and differential entropy, and re-express the first law of entanglement entropy in terms of bit threads. Inclusion of quantum effects imposes some constraints on the bulk entanglement via the dominant energy condition. We also apply our method to ascertain a bit thread configuration in a certain dynamical spacetime.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-26T11:30:32Z</published>
+    <arxiv:comment>replaced with the journal version with minor corrections</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <arxiv:journal_ref>J. High Energ. Phys. 2026, 49 (2026)</arxiv:journal_ref>
+    <author>
+      <name>Pratik K. Das</name>
+    </author>
+    <author>
+      <name>Manavendra Mahato</name>
+    </author>
+    <arxiv:doi>10.1007/JHEP01(2026)049</arxiv:doi>
+    <link rel="related" href="https://doi.org/10.1007/JHEP01(2026)049" title="doi"/>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/1907.08126v1</id>
+    <title>Lectures on entanglement entropy in field theory and holography</title>
+    <updated>2019-07-18T16:05:49Z</updated>
+    <link href="https://arxiv.org/abs/1907.08126v1" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/1907.08126v1" rel="related" type="application/pdf" title="pdf"/>
+    <summary>These notes, based on lectures given at various schools over the last few years, aim to provide an introduction to entanglement entropies in quantum field theories, including holographic ones. We explore basic properties and simple examples of entanglement entropies, mostly in two dimensions, with an emphasis on physical rather than formal aspects of the subject. In the holographic case, the focus is on how the Ryu-Takayanagi formula geometrically realizes general features of field-theory entanglement, while revealing special properties of holographic theories. In order to make the notes somewhat self-contained for readers whose background is in high-energy theory, a brief introduction to the relevant aspects of quantum information theory is included.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="cond-mat.stat-mech" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2019-07-18T16:05:49Z</published>
+    <arxiv:comment>66 pages</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Matthew Headrick</name>
+    </author>
+  </entry>
+  <entry>
+    <id>http://arxiv.org/abs/2508.14478v2</id>
+    <title>Toward a Consistent Definition of Holographic Entanglement Entropy in de Sitter Space</title>
+    <updated>2025-08-27T12:39:18Z</updated>
+    <link href="https://arxiv.org/abs/2508.14478v2" rel="alternate" type="text/html"/>
+    <link href="https://arxiv.org/pdf/2508.14478v2" rel="related" type="application/pdf" title="pdf"/>
+    <summary>We investigate a new definition of holographic entanglement entropy in the framework of static patch holography for de Sitter space. Using the replica trick and twist operator formalism, we derive an entropy functional in three-dimensional de Sitter space expressed through de Sitter Green's functions. Since the naive Ryu-Takayanagi prescription in de Sitter spacetime fails to satisfy strong subadditivity, we demand that our proposed formula be consistent with the fundamental entropic inequalities. The resulting conditions place nontrivial constraints on the undetermined parameter space of static patch holography. Our results demonstrate that entanglement inequalities provide a sharp diagnostic for candidate definitions of entanglement entropy in de Sitter holography and offer quantitative evidence in support of static patch holography as a consistent framework.</summary>
+    <category term="hep-th" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="gr-qc" scheme="http://arxiv.org/schemas/atom"/>
+    <category term="quant-ph" scheme="http://arxiv.org/schemas/atom"/>
+    <published>2025-08-20T07:02:19Z</published>
+    <arxiv:comment>57 pages, reference added v2</arxiv:comment>
+    <arxiv:primary_category term="hep-th"/>
+    <author>
+      <name>Shan-Ming Ruan</name>
+    </author>
+    <author>
+      <name>Yu-ki Suzuki</name>
+    </author>
+  </entry>
+</feed>

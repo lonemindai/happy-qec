@@ -1,0 +1,20 @@
+2026-11-25T08:58:30-06:00
+lake build HappyQEC.RTRows.R17
+⚠ [6787/6802] Replayed HappyQEC.Bitmask
+warning: HappyQEC/Bitmask.lean:44:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: HappyQEC/Bitmask.lean:46:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: HappyQEC/Bitmask.lean:46:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+⚠ [6791/6802] Replayed HappyQEC.Entropy
+warning: HappyQEC/Entropy.lean:60:70: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [6797/6802] Replayed HappyQEC.MinCut
+warning: HappyQEC/MinCut.lean:110:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: HappyQEC/MinCut.lean:119:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: HappyQEC/MinCut.lean:121:12: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: HappyQEC/MinCut.lean:130:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+✔ [6801/6802] Built HappyQEC.RTRows.R17 (59s)
+Build completed successfully (6802 jobs).
+	Command being timed: "lake build HappyQEC.RTRows.R17"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 1:08.68
+	Maximum resident set size (kbytes): 6589452
+	Exit status: 0
+EXIT 0

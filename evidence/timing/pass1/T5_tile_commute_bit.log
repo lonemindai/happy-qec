@@ -1,0 +1,8 @@
+2026-11-25T09:48:38-06:00
+lake env lean timing/T5_tile_commute_bit.lean (timeout 900s, MemoryMax via systemd-run)
+	User time (seconds): 2.67
+	System time (seconds): 5.88
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:37.35
+	Maximum resident set size (kbytes): 3509756
+	Exit status: 0
+EXIT 0

@@ -1,0 +1,13 @@
+2026-11-25T08:11:47-06:00
+lake build HappyQEC.Rank
+⚠ [6787/6790] Replayed HappyQEC.Bitmask
+warning: HappyQEC/Bitmask.lean:44:8: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+warning: HappyQEC/Bitmask.lean:46:8: `dif_neg` has been deprecated: Use `dite_eq_right` instead
+warning: HappyQEC/Bitmask.lean:46:19: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+✔ [6789/6790] Built HappyQEC.Rank (4.2s)
+Build completed successfully (6790 jobs).
+	Command being timed: "lake build HappyQEC.Rank"
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:09.89
+	Maximum resident set size (kbytes): 3528308
+	Exit status: 0
+EXIT 0
