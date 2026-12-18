@@ -1,3 +1,12 @@
+---
+# ARCHIVED — superseded by happy-qeclean
+
+**This repository is archived and no longer maintained. The current, canonical release of this work is [lonemindai/happy-qeclean](https://github.com/lonemindai/happy-qeclean) — now at Version 1.2: exact Ryu–Takayanagi for HaPPY at every radius, machine-checked in Lean 4.**
+
+What follows is the original README of this earlier publication (November 2026, "HaPPY on QECLean": the REPORT.md paper and its Lean sources), kept for provenance.
+
+---
+
 # happy-qec — HaPPY on QECLean
 
 **HaPPY on QECLean: perfect tensor and exact RT, rebuilt on QECLean's definitions, gaps closed or ledgered.**
